@@ -1,0 +1,7 @@
+pair,recommended_diff_exact,recommended_diff_float,max_gain_lower_exact,max_gain_upper_exact,full_lower_exact,full_upper_exact,full_lower_float,full_upper_float,discrete_tie_attainable,status
+X2 - X4,19/240,0.079167,49/720,23/240,49/720,23/240,0.068056,0.095833,0,strict_dominance
+X2 - X3,13/144,0.090278,49/720,77/720,49/720,77/720,0.068056,0.106944,0,strict_dominance
+X2 - X1,13/120,0.108333,31/360,47/360,31/360,47/360,0.086111,0.130556,0,strict_dominance
+X4 - X3,1/90,0.011111,-1/90,1/45,-1/90,1/45,-0.011111,0.022222,1,reversible
+X4 - X1,7/240,0.029167,1/144,11/240,1/144,11/240,0.006944,0.045833,0,strict_dominance
+X3 - X1,13/720,0.018056,-1/240,11/240,-1/240,11/240,-0.004167,0.045833,0,reversible

@@ -1,0 +1,46 @@
+{
+  "os": "Windows-11-10.0.26300-SP0",
+  "arch": "AMD64",
+  "processor": "Intel64 Family 6 Model 186 Stepping 2, GenuineIntel",
+  "python": "3.12.6",
+  "numpy": "2.1.2",
+  "scipy": "1.16.3",
+  "pandas": "2.2.2",
+  "sklearn": "1.7.2",
+  "threadpoolctl": "3.6.0",
+  "highs": "1.8.0",
+  "threads": 1,
+  "pools": [
+    {
+      "internal_api": "openblas",
+      "prefix": "libscipy_openblas",
+      "version": "0.3.27",
+      "num_threads": 1
+    },
+    {
+      "internal_api": "openmp",
+      "prefix": "vcomp",
+      "version": null,
+      "num_threads": 1
+    },
+    {
+      "internal_api": "openblas",
+      "prefix": "libscipy_openblas",
+      "version": "0.3.29.dev",
+      "num_threads": 1
+    }
+  ],
+  "logical_cores": 16,
+  "timer": "perf_counter_ns",
+  "start": "2026-12-28T12:55:46.443785+08:00",
+  "schedule_seed": [
+    660002,
+    1
+  ],
+  "bootstrap_seed": 660001,
+  "warmup": 660997,
+  "manifest_sha256": "938901fba87d11c07217fda30095b04aa0c71dbb10798b4e10fadfcd70e8039a",
+  "script_sha256": "edd41068f0e24e21008cd9ebb35ae4112df9196d033f3fb0475d35f3a1e8a28c",
+  "timing": "perf_counter_ns around solver call, cold EF move cache, plan recovery included, common replay outside",
+  "mip_limit_seconds": 120
+}

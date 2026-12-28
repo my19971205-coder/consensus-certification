@@ -1,0 +1,32 @@
+{
+  "dataset": "Kunshan retrospective emergency decision case (initial anonymous HFLTS evaluations)",
+  "dimensions": {
+    "q_experts": 20,
+    "m_alternatives": 4,
+    "n_attributes": 6,
+    "g_max_grade": 3,
+    "unique_cells": 480
+  },
+  "frozen_parameters": {
+    "weights_int": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "p": 1,
+    "W": 6,
+    "budget": 48,
+    "gc_target": "97/100"
+  },
+  "fields": {
+    "expert_id": "Anonymous expert identifier (KS-01 to KS-20)",
+    "alternative": "Candidate emergency response plan (X1 to X4)",
+    "attribute": "Benefit-type evaluation criterion (C1 to C6)",
+    "initial_l": "Initial continuous HFLTS lower grade index in {0,1,2,3}",
+    "initial_r": "Initial continuous HFLTS upper grade index in {0,1,2,3} with initial_l <= initial_r"
+  },
+  "note": "Contains ONLY experts original pre-consensus evaluations. Model-computed terminal adjustments are stored separately in reference/kunshan/kunshan_recommended_adjustments.csv as algorithmic outputs."
+}

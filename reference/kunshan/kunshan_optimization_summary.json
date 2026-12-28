@@ -1,0 +1,69 @@
+{
+  "case": "Kunshan",
+  "environment_id": "env_9af8fca4518d",
+  "dimensions": {
+    "q": 20,
+    "m": 4,
+    "n": 6,
+    "g": 3,
+    "unique_evaluations": 480
+  },
+  "derived_weight_parameters": {
+    "a_weights": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "p": 1,
+    "W": 6
+  },
+  "optimization_exact": {
+    "R_active_endpoint_vectors": 48,
+    "M_nontrivial_boundaries": 65,
+    "Lambda": 27360,
+    "L_required": 2796,
+    "Y_star": 2798,
+    "tau": 2,
+    "s_star": 184,
+    "min_cost_exact": "92/3",
+    "min_cost_float": 30.666667,
+    "initial_gc_exact": "742/855",
+    "initial_gc_float": 0.867836,
+    "terminal_gc_exact": "13271/13680",
+    "terminal_gc_float": 0.970102,
+    "standalone_gain_exact": "1063/13680",
+    "interaction_gain_exact": "7/285",
+    "n_modified_cells": 148,
+    "n_modified_experts": 20,
+    "initial_scores_exact": {
+      "X1": "95/144",
+      "X2": "173/240",
+      "X3": "503/720",
+      "X4": "523/720"
+    },
+    "recommended_scores_exact": {
+      "X1": "469/720",
+      "X2": "547/720",
+      "X3": "241/360",
+      "X4": "49/72"
+    },
+    "subgroup_sizes": [
+      19,
+      1
+    ],
+    "silhouette": 0.278131
+  },
+  "certification_summary": {
+    "distinct_score_vectors_X_plus": 36,
+    "distinct_score_vectors_X_star": 36,
+    "invariant_winner": "X2",
+    "reversible_pairs": [
+      "X4 - X3 (tie attainable)",
+      "X3 - X1 (reversible without tie)"
+    ],
+    "leave_one_expert_out_X2_winner_rate": "20/20"
+  }
+}

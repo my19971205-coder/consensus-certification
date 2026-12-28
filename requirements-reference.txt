@@ -1,0 +1,5 @@
+# Alternative installation for the recorded benchmark stack (Python 3.12.6).
+-r timing/requirements.txt
+threadpoolctl==3.6.0
+psutil==7.2.2
+matplotlib==3.10.8

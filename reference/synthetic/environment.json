@@ -1,0 +1,76 @@
+{
+  "environment_id": "env_9af8fca4518d",
+  "design_version": "v2-indep (Section 6 pure synthetic; base shares 16 17 19 21 23 24)",
+  "os_platform": "Windows-11-10.0.26300-SP0",
+  "cpu_model": "13th Gen Intel(R) Core(TM) i5-1340P",
+  "processor_id": "Intel64 Family 6 Model 186 Stepping 2, GenuineIntel",
+  "machine": "AMD64",
+  "physical_cores": 12,
+  "logical_cores": 16,
+  "total_ram_gib": 15.747,
+  "python_version": "3.12.6",
+  "assertions_enabled": true,
+  "packages": {
+    "numpy": "2.1.2",
+    "scipy": "1.16.3",
+    "highs_backend": "1.8.0",
+    "pandas": "2.2.2",
+    "scikit_learn": "1.7.2",
+    "psutil": "7.2.2"
+  },
+  "thread_env": {
+    "OMP_NUM_THREADS": "1",
+    "OPENBLAS_NUM_THREADS": "1",
+    "MKL_NUM_THREADS": "1",
+    "BLIS_NUM_THREADS": "1",
+    "VECLIB_MAXIMUM_THREADS": "1",
+    "NUMEXPR_NUM_THREADS": "1"
+  },
+  "threadpool_verified_single_thread": [
+    {
+      "user_api": "blas",
+      "internal_api": "openblas",
+      "num_threads": 1,
+      "prefix": "libscipy_openblas",
+      "version": "0.3.27",
+      "threading_layer": "pthreads",
+      "architecture": "Haswell"
+    },
+    {
+      "user_api": "openmp",
+      "internal_api": "openmp",
+      "num_threads": 1,
+      "prefix": "vcomp",
+      "version": null
+    },
+    {
+      "user_api": "blas",
+      "internal_api": "openblas",
+      "num_threads": 1,
+      "prefix": "libscipy_openblas",
+      "version": "0.3.29.dev",
+      "threading_layer": "pthreads",
+      "architecture": "Haswell"
+    }
+  ],
+  "candidate_src_sha256": {
+    "src/__init__.py": "6501d87b01cad06dd012f9a80e83b14ba169252d26bacba3765e45ba74db6a52",
+    "src/data_loader.py": "8baef95e86d268eeb4d843e1394bda7ce0bb17ec9b8e0b67e03fb0f28088e436",
+    "src/grade_boundary_dp.py": "e27d4e9885431f8e573f37c53c8e4fd1239758d3b872a67cdacbf578382bf610",
+    "src/metrics_and_attribution.py": "1d4310cc5eeb898c66f6894c1cfae5c2da428a38b932e63d5627c1bb2eb65c18",
+    "src/ranking_certification_dp.py": "2e9d8b17e515b9289f7dd5d0ffbe98b9d170a252330e45c8cec9a0a2fde48d1a",
+    "src/reference_compact_milp.py": "20582c5507dd6a2eb5a2b3079522a2af4d063beff2cebc8950f36212415614d8",
+    "src/reference_endpoint_dp.py": "e5e3e74ca547c6671ae7bdb9c5dca8a404dbf70bbaf30012a6c1cd636bcdeb99"
+  },
+  "protocol_sha256": {
+    "protocol/benchmark.csv": "ebebd857be1af9d9f472630e51af9c2e31b3c6edef8757c06dc73b987047a725",
+    "inputs/matrices.npz": "0326b87003c4a62a1d4a135ffeb7499c0f31a98dcdc8367bef7a3ba98ce1904c"
+  },
+  "schedule_seed": 660002,
+  "bootstrap_seed": 660001,
+  "time_limits_s": {
+    "opt": 120,
+    "cert": 180
+  },
+  "rss_limit_gib_advisory": 8.0
+}
